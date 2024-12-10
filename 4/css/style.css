@@ -1,0 +1,46 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: sans-serif;
+}
+
+#container{
+	width: 375px;
+	height: 812px;
+	margin: 0 auto;
+	position: relative;
+	background-image: url("../images/final.png");
+	background-repeat: no-repeat;
+	background-position: center center;
+
+}
+
+.boton{
+	position: absolute;
+	top: 88.2%;
+	left: 6%;
+	background-image: url(../images/boton.png);
+	width: 89%;
+	height: 6%;
+	background-repeat: no-repeat;
+	background-position: center center;
+	cursor: pointer;
+}
+
+@media screen and (max-width: 375px) {
+
+	#container {
+		width: 375px;
+		height: 812px;
+	}
+}
+
+@media screen and (max-width: 575px) {
+
+	#container {
+		background-size: cover;
+		width: 100%;
+		height: 110vh;
+	}
+}

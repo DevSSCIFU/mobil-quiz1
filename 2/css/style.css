@@ -1,0 +1,45 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+#container{
+	width: 375px;
+	height: 1299px;
+	margin: 0 auto;
+	position: relative;
+	background-image: url("../images/instructions.png");
+	background-repeat: no-repeat;
+	background-position: center center;
+}
+
+.home_btn{
+	position: absolute;
+	top: 92%;
+	left: 0.7%;
+	background-image: url(../images/Boton.png);
+	width: 100%;
+	height: 6%;
+	background-repeat: no-repeat;
+	background-position: center center;
+	cursor: pointer;
+}
+
+
+/*@media screen and (max-width: 375px) {
+
+	#container {
+		width: 375px;
+		height: 1299px;
+	}
+}*/
+
+@media screen and (max-width: 580px) {
+
+	#container {
+		background-size: cover;
+		width: 100%;
+		height: 180vh;
+	}
+}
