@@ -16,11 +16,11 @@
 
 .home_btn{
 	position: absolute;
-	top: 83%;
+	top: 84.5%;
 	left: 6%;
 	background-image: url(../images/boton.png);
 	width: 89%;
-	height: 6%;
+	height: 4%;
 	background-repeat: no-repeat;
 	background-position: center center;
 	cursor: pointer;
