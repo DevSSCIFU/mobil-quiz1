@@ -7,6 +7,7 @@ const element = document.getElementById("miElement");
 const btn3 = document.getElementById("btn3");
 const congratulation = document.getElementById('congratulation');
 const clickSound = document.getElementById('sound');
+const sound_finish = document.getElementById('sound_congratulation');
 const clickSound_word = document.getElementById('sound_able');
 const card_start1 = document.getElementById('card_start1');
 const card_start2 = document.getElementById('card_start2');
@@ -157,6 +158,7 @@ function endSelection() {
 
         if (wordsFound.length === words.length) {
             setTimeout(() => {
+                sound_finish.play();
                 element.classList.remove("boton2");
                 btn3.classList.remove("btn3");
                 element.classList.add("boton");
