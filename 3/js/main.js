@@ -81,7 +81,6 @@ function canPlaceWordAt(word, grid, row, col, direction) {
     return true;
 }
 
-
 // Renderizar la cuadrícula
 function renderGrid(grid) {
     const container = document.getElementById('wordSearchContainer');
@@ -146,13 +145,19 @@ function endSelection() {
         return wordGrid[row][col];
     }).join('');
 
+    // Añadir la palabra encontrada a la lista de palabras encontradas
     if (words.includes(selectedWord) && !wordsFound.includes(selectedWord)) {
         wordsFound.push(selectedWord);
+        // Marcar las celdas de la palabra encontrada
         currentSelection.forEach(idx => {
-            document.querySelector(`[data-index="${idx}"]`).classList.add('found');
+            const cellElement = document.querySelector(`[data-index="${idx}"]`);
+            cellElement.classList.add('found'); // Marcar la celda como encontrada
+            cellElement.classList.remove('selecte'); // Asegurarse de que no esté marcada como seleccionada
         });
-        clickSound_word.play();
+
+        // Marcar la palabra como encontrada en la lista de palabras
         document.querySelector(`[data-word="${selectedWord}"]`).classList.add('found');
+        clickSound_word.play();
         currentSelection = [];
 
         if (wordsFound.length === words.length) {
@@ -170,7 +175,10 @@ function endSelection() {
         }
     } else {
         currentSelection.forEach(idx => {
-            document.querySelector(`[data-index="${idx}"]`).classList.remove('selected');
+            const cellElement = document.querySelector(`[data-index="${idx}"]`);
+            if (!cellElement.classList.contains('found')) { // Solo desmarcar si no está marcada como encontrada
+                cellElement.classList.remove('selected');
+            }
         });
         currentSelection = [];
     }
