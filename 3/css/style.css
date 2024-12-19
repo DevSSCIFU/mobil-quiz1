@@ -96,29 +96,17 @@
 	background-position: center center;
 }
 
-.card_inicio{
-	position: absolute;
-	top: 81.5%;
-	left: 4%;
-	font-weight: 900;
-	color: #1Caa1C;
-}
-
-.card_inicio1{
-	display: none;
-}
-
 .card_final{
 	display: none;
 }
 
 .card_final1{
 	position: absolute;
-	font-size: 198%;
+	font-size: 1.361em;
 	top: 81%;
 	left: 4%;
-	font-weight: 300;
-	color: black;
+	font-weight: 400;
+	color: rgba(25, 224, 58, 0.712);
 }
 
 .boton2{
@@ -168,9 +156,6 @@
 	.wordsList {
 		top: 66.5%;
 	}
-	.card_inicio{
-		top: 67.5%;
-	}
 }
 
 @media screen and (max-width: 475px) {
@@ -196,10 +181,6 @@
 		top: 69.5%;
 	}
 	
-	.card_inicio{
-		top: 68.5%;
-	}
-
 	.congratulation2{
 		width: 93%;
 		height: 53.4%;
