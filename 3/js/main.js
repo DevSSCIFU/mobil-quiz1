@@ -9,7 +9,6 @@ const congratulation = document.getElementById('congratulation');
 const clickSound = document.getElementById('sound');
 const sound_finish = document.getElementById('sound_congratulation');
 const clickSound_word = document.getElementById('sound_able');
-const card_start1 = document.getElementById('card_start1');
 const card_start2 = document.getElementById('card_start2');
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -163,8 +162,6 @@ function endSelection() {
                 btn3.classList.remove("btn3");
                 element.classList.add("boton");
                 btn3.classList.add("boton3");
-                card_start1.classList.remove("card_inicio");
-                card_start1.classList.add("card_inicio1");
                 card_start2.classList.remove("card_final");
                 card_start2.classList.add("card_final1");
                 congratulation.classList.add("congratulation2");      
