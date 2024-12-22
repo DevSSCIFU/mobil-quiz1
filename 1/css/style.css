@@ -23,7 +23,7 @@
 	height: 4%;
 	background-repeat: no-repeat;
 	background-position: center center;
-	cursor: pointer;
+	cursor: default;
 	border-radius: 10px;
 }
 
