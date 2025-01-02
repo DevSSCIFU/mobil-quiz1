@@ -1,0 +1,146 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: sans-serif;
+}
+
+body{
+	height: 100vh;
+	flex-direction: column;
+	/*justify-content: center;*/
+	justify-content: space-between;
+	align-items: center;
+	overflow: hidden;
+}
+
+header{
+	background-color: #006915;
+	align-items: start;
+}
+
+#logo{
+	height: 7%;
+	width: auto;
+	margin-left: 4%;
+}
+
+#instrucciones{
+	width: 100%;
+	display: flex;
+	flex-direction: column;	
+	justify-content: center;
+	margin-bottom: -1%;
+}
+
+#instrucciones p{
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	font-size: 0.9em;
+	margin: 0.5% 4%; /*Ajustar*/
+	font-weight: bold;
+}
+
+#instrucciones p:nth-child(2){
+	font-size: 1em;
+}
+
+#instrucciones .comoJugar{
+	color: #006915;
+	font-size: 1em;
+	margin-bottom: -1%;
+}
+
+#instrucciones ul{
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	font-size: 0.9em;
+	margin-left: 8%;/*Ajustar*/
+	font-weight: bold;
+	padding: 2%;
+}
+
+#tarjetas{
+	background-color: #006915;
+	color:white;
+	padding: 0 25%;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	margin: 0 1%;
+	font-weight: bold;
+	border-radius: 6%;
+}
+
+#tarjetas ul {
+    list-style: none;
+	font-size: 0.9em;
+}
+
+#tarjetas ul li::before {
+    content: "-";        
+    position: absolute;  
+    left: 22%;             
+    font-weight: bold;   
+    color: #FFF;      
+}
+
+#tarjetas p{
+	margin: 2px;
+}
+
+#titulo{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+#titulo h2{
+	color: #006915;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	font-size: clamp(1.5em, 2vw, 2em);
+}
+
+.boton{
+	position: absolute;
+	top: 90%;
+	left: 6%;
+	background-image: url(../images/boton.png);
+	width: 89%;
+	height: 6%;
+	background-repeat: no-repeat;
+	background-position: center center;
+	cursor: default;
+	display: block;
+}
+
+
+@media screen and (max-width: 575px) {
+
+	#container {
+		width: 100%;
+		height: 100vh;
+	}
+
+	#instrucciones{
+		margin-bottom: 0;
+	}
+
+	#instrucciones p {
+		font-size: 0.9em;
+	}
+
+	#tarjetas {
+		padding: 0 25%;
+		font-size: 0.9em;
+	}
+
+	#titulo h2{
+		margin: 5px 0;
+	}
+
+	#instrucciones p:nth-child(2){
+		margin-top: 10px;
+	}
+	#instrucciones .comoJugar{
+		color: #006915;
+		font-size: 1em;
+		margin-bottom: 0;
+	}
+}

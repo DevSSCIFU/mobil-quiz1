@@ -1,0 +1,91 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: 100vh;
+	flex-direction: column;
+	overflow: hidden; /*Evita Scroll*/
+  }
+  
+#container{
+	background-color: #ffffff;
+	width: 100%;
+	height: 60vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+#logo{
+	height: 70%; 
+	width: 60%;
+	margin-top: 4%;
+}
+
+#container_down{
+	background-image: url(../images/fondo.png);
+	width: 100%;
+	height: 100vh; 
+	display: flex;
+	justify-content: center;
+	align-items: flex-end;
+	background-size: cover;
+}
+
+.home_btn{
+	width: 343px;
+	height: 43px;
+	background-image: url(../images/boton.png);
+	background-repeat: no-repeat;
+	background-position: center center;
+	margin-bottom: 38%; 
+	border-radius: 10px;
+}
+
+@media screen and (max-width: 375px) {
+
+	body {
+		width: 100%;
+		height: 100vh;
+		flex-direction: column;
+	}
+
+	#container{
+		height: 30%; 
+	}
+		
+	#logo{
+		height: 40%; 
+		margin-top: 10%;
+	}
+
+	#container_down{
+		height: 30%; 
+	}
+
+	.home_btn{
+    width: 80%; 
+    height: 40px; 
+    margin-bottom: 10%; 
+  }
+}
+
+@media screen and (max-width: 580px) {
+
+	#container {
+		height: 95vh;
+	}
+
+	#logo{
+		height: 50%; 
+		width: 98%;
+		margin-top: 37%;
+	}
+}
