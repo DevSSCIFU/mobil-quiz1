@@ -43,6 +43,7 @@ header{
 
 #instrucciones p:nth-child(2){
 	font-size: 1em;
+	margin-top: 0;
 }
 
 #instrucciones .comoJugar{
@@ -56,7 +57,7 @@ header{
 	font-size: 0.9em;
 	margin-left: 8%;
 	font-weight: bold;
-	padding: 2%;
+	padding: 0.9%;
 	color: gray;
 }
 
@@ -72,7 +73,7 @@ header{
 
 #tarjetas ul {
     list-style: none;
-	font-size: 0.9em;
+	font-size: 0.75em;
 }
 
 #tarjetas ul li::before {
@@ -133,13 +134,22 @@ header{
 		font-size: 0.9em;
 	}
 
+	#tarjetas ul {
+		font-size: 0.9em;
+	}
+
 	#titulo h2{
 		margin: 5px 0;
 	}
 
-	#instrucciones p:nth-child(2){
-		margin-top: 10px;
+	#instrucciones p{
+		margin: 0 4%;
 	}
+
+	#instrucciones p:nth-child(2){
+		margin-top: 7px;
+	}
+	
 	#instrucciones .comoJugar{
 		color: #006915;
 		font-size: 1em;
