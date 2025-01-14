@@ -47,8 +47,8 @@ body{
 }
 
 #wordSearchContainer div {
-    width: 100%; /* Ajusta ancho de contenedores según el tamaño deseado */
-    height: 100%; /* Ajusta alto de contenedores según el tamaño deseado */
+    width: 88%; /* Ajusta ancho de contenedores según el tamaño deseado */
+    height: 88%; /* Ajusta alto de contenedores según el tamaño deseado */
     display: flex;
     justify-content: center;
     align-items: center;
