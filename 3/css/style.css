@@ -82,7 +82,7 @@ body{
 }
 
 .wordsList div {
-    padding: 8px 0;
+    padding: 3px 0;
     margin: 1px;
     border-radius: 4px;
     font-size: 14px;
@@ -191,7 +191,7 @@ body{
 	}
 
 	.wordsList {
-		top: 71.5%;
+		top: 74.5%;
 		left: 1%;
 	}
 
@@ -201,7 +201,7 @@ body{
 	}
 
 	.card_final1{
-		top: 67%;
+		top: 71%;
 		font-size: 1.2em;
 	}
 }
