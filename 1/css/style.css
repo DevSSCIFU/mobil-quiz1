@@ -14,15 +14,6 @@ body {
 	margin: 0 auto;
 	overflow: hidden; /*Evita Scroll*/
   }
-  
-#container{
-	background-color: #ffffff;
-	width: auto;
-	height: 40vh;
-	display: flex;
-	justify-content: center;
-	align-items: center;
-}
 
 #logo{
 	height: 194px;
@@ -30,12 +21,21 @@ body {
 	margin: 5%;
 }
 
-#container_down{
+#up{
+	background-color: #ffffff;
+	width: auto;
+	height: 40vh;
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+}
+
+#down{
 	background-image: url(../images/fondo.png);
 	background-repeat: no-repeat;
 	background-size: cover;
 	width: auto;
-	height: 60vh; 
+	height: 60vh;
 	display: flex;
 	justify-content: center;
 	align-items: flex-end;
